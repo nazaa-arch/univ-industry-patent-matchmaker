@@ -1,0 +1,9 @@
+{
+  "id": "IND-NEED-CUSTOM",
+  "company": "PT Energi Hijau Nusantara",
+  "sector": "EV & Energy Storage",
+  "problem_statement": "We need an eco-friendly hydrometallurgical process to recover lithium, cobalt, and nickel from spent EV battery packs at TRL 5 or above.",
+  "target_trl": 6,
+  "required_keywords": ["battery", "recycling", "lithium", "hydrometallurgy"],
+  "timeline_months": 12
+}
