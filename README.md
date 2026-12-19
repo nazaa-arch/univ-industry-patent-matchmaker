@@ -1,5 +1,7 @@
 # University-to-Industry Research & Patent Matchmaker
 
+[![CI](https://github.com/nazaa-arch/univ-industry-patent-matchmaker/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/univ-industry-patent-matchmaker/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A semantic RAG (Retrieval-Augmented Generation) matchmaker connecting university patents, lab prototypes, and research outputs with industrial R&D needs.
 
 Inspired by **PRIMA X CEO Summit ITB 2026** ([International Media](https://www.internationalmedia.id/2026/12/itb-satukan-riset-dan-industri-lewat.html)), this starter repository demonstrates how Technology Transfer Offices (TTOs) and industrial R&D teams can bridge the commercialization gap using hybrid semantic retrieval, Technology Readiness Level (TRL) alignment, and grounded partnership brief generation.
