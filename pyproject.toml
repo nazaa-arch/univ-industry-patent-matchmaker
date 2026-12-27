@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "univ-industry-patent-matchmaker"
-version = "0.1.0"
+version = "1.0.0"
 description = "Semantic RAG matchmaker connecting university research and patents with industrial R&D needs."
 readme = "README.md"
 license = { text = "MIT" }

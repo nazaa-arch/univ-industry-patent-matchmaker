@@ -1,6 +1,6 @@
 {
   "name": "univ-industry-patent-matchmaker",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Semantic RAG matchmaker connecting university research and patents with industrial R&D needs.",
   "scripts": {
